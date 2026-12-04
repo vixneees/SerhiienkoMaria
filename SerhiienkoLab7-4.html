@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="#FFF0F5" text="#66334D">
+
+    <h2 align="center">
+        <font color="#D63384" face="Arial">
+            Форма для оформлення замовлення товару
+        </font>
+    </h2>
+
+    <hr color="#E8A0BF">
+
+    <form action="#" method="get">
+
+        <pre>
+<font color="#C2185B"><b>Особисті дані</b></font>
+
+Номер банківського рахунку:
+<input type="text" name="bank" size="35" maxlength="30">
+
+Особистий номер користувача:
+<input type="text" name="personal" size="35" maxlength="30">
+
+<font color="#C2185B"><b>Вибір товарів</b></font>
+
+Оберіть товари (можна вибрати декілька):
+        </pre>
+
+        <select name="products" size="5" multiple>
+            <option value="laptop">Ноутбук</option>
+            <option value="phone">Мобільний телефон</option>
+            <option value="tablet">Планшет</option>
+            <option value="mouse">Комп'ютерна миша</option>
+            <option value="keyboard">Клавіатура</option>
+            <option value="monitor">Монітор</option>
+        </select>
+
+        <br><br>
+
+        <font color="#C2185B"><b>Коментарі до замовлення:</b></font>
+        <br>
+        <textarea name="comments" cols="50" rows="5" wrap="virtual"></textarea>
+
+        <br><br>
+
+        <font color="#C2185B"><b>Спосіб оплати:</b></font>
+        <br>
+        <input type="radio" name="payment" value="cash" checked> Готівковий розрахунок
+        <br>
+        <input type="radio" name="payment" value="noncash"> Безготівковий розрахунок
+
+        <br><br>
+
+        <font color="#C2185B"><b>Додаткова інформація:</b></font>
+        <br>
+        Яку додаткову інформацію бажаєте отримати?
+        <br>
+        <input type="checkbox" name="information" value="balance"> Дані про залишки на рахунку
+        <br>
+        <input type="checkbox" name="information" value="payments"> Список останніх виплат по рахунку
+
+        <br><br>
+
+        <hr color="#E8A0BF">
+
+        <p align="center">
+            <input type="reset" value="Очистити форму">
+            <input type="submit" value="Надіслати замовлення">
+        </p>
+
+    </form>
+
+</body>
+</html>

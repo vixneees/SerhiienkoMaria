@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команди Git</title>
+    <link rel="stylesheet" type="text/css" href="git_commands.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <h1>Мій особистий блог</h1>
+            <p>Сергієнко Марія</p>
+        </div>
+        <div class="header-right">
+            <a href="SerhiienkoLab10-2-flexbox.html">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="col">
+            <h2 class="green-title">Create a Repository</h2>
+            <p class="desc">From scratch - Create a new local repository</p>
+            <p class="cmd">$ git init [project name]</p>
+
+            <p class="desc">Download from an existing repository</p>
+            <p class="cmd">$ git clone my_url</p>
+
+            <h2 class="green-title">Observe your Repository</h2>
+            <p class="desc">List new or modified files not yet committed</p>
+            <p class="cmd">$ git status</p>
+
+            <p class="desc">Show the changes to files not yet staged</p>
+            <p class="cmd">$ git diff</p>
+
+            <p class="desc">Show the changes to staged files</p>
+            <p class="cmd">$ git diff --cached</p>
+
+            <p class="desc">Show all staged and unstaged file changes</p>
+            <p class="cmd">$ git diff HEAD</p>
+
+            <p class="desc">Show the changes between two commit ids</p>
+            <p class="cmd">$ git diff commit1 commit2</p>
+
+            <p class="desc">List the change dates and authors for a file</p>
+            <p class="cmd">$ git blame [file]</p>
+
+            <p class="desc">Show the file changes for a commit id and/or file</p>
+            <p class="cmd">$ git show [commit]:[file]</p>
+
+            <p class="desc">Show full change history</p>
+            <p class="cmd">$ git log</p>
+
+            <p class="desc">Show change history for file/directory including diffs</p>
+            <p class="cmd">$ git log -p [file/directory]</p>
+        </div>
+    </div>
+</body>
+</html>

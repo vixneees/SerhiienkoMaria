@@ -1,0 +1,96 @@
+body {
+    background-image: url("image/Back.png");
+    background-color: #FFF0F5;
+    background-repeat: repeat;
+    color: #333333;
+    font-family: Times New Roman;
+    font-size: 16pt;
+}
+
+h1 {
+    color: #470909;
+    font-family: Arial;
+    font-size: 28pt;
+    font-weight: bold;
+    font-style: normal;
+    text-align: center;
+}
+
+h2 {
+    color: #800000;
+    font-family: Arial;
+    font-size: 20pt;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+p {
+    text-align: justify;
+    text-indent: 3%;
+    margin-left: 5%;
+    margin-right: 5%;
+    font-style: italic;
+    font-size: 15pt;
+    line-height: 1.4;
+}
+
+.menu {
+    text-align: center;
+    text-indent: 0;
+    font-style: normal;
+    font-family: Arial;
+    font-size: 15pt;
+    font-weight: bold;
+}
+
+.small {
+    color: #666666;
+    font-family: Arial;
+    font-size: 10pt;
+    font-style: italic;
+    text-align: center;
+    text-indent: 0;
+}
+
+.img-left {
+    float: left;
+    margin-left: 5%;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 2px solid #800000;
+    width: 250px;
+}
+
+.img-right {
+    float: right;
+    margin-right: 5%;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border: 2px solid #800000;
+    width: 250px;
+}
+
+.clear {
+    clear: both;
+}
+
+a:link {
+    color: #800000;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+a:visited {
+    color: #820000;
+    text-decoration: none;
+}
+
+a:active {
+    color: #FF0000;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #c51111;
+    text-decoration: underline;
+}

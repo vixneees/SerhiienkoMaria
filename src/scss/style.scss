@@ -1,0 +1,131 @@
+$bg-color: #181818;
+$dark-panel: #111111;
+$orange: #E69138;
+$white: #FFFFFF;
+$gray: #CCCCCC;
+
+body {
+    background-color: $bg-color;
+    color: $white;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.clear {
+    clear: both;
+}
+
+.header {
+    background-color: $dark-panel;
+    padding: 15px 5%;
+
+    .logo {
+        float: left;
+        color: $orange;
+        font-size: 20pt;
+        font-weight: bold;
+        text-decoration: none;
+        margin-right: 30px;
+    }
+
+    .menu {
+        list-style: none;
+        margin: 0;
+        padding: 5px 0;
+
+        li {
+            float: left;
+            margin-right: 15px;
+
+            a {
+                color: $white;
+                text-decoration: none;
+                font-size: 11pt;
+                font-weight: bold;
+
+                &:hover {
+                    color: $orange;
+                }
+            }
+        }
+    }
+}
+
+.content {
+    width: 90%;
+    margin: 20px auto;
+
+    h2 {
+        font-size: 15pt;
+        margin-top: 25px;
+        margin-bottom: 15px;
+
+        .right-link {
+            float: right;
+            font-size: 11pt;
+            color: $gray;
+            text-decoration: none;
+
+            &:hover {
+                color: $orange;
+            }
+        }
+    }
+}
+
+.row {
+    width: 100%;
+
+    .card {
+        float: left;
+        width: 13.2%;
+        margin-right: 1%;
+        text-align: center;
+
+        img {
+            width: 100%;
+            height: 200px;
+            border: 1px solid #333333;
+        }
+
+        p {
+            margin-top: 5px;
+            font-size: 10pt;
+
+            a {
+                color: $gray;
+                text-decoration: none;
+
+                &:hover {
+                    color: $orange;
+                }
+            }
+        }
+    }
+}
+
+.footer {
+    background-color: $dark-panel;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+
+    a {
+        color: $white;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 0 10px;
+
+        &:hover {
+            color: $orange;
+        }
+    }
+
+    .small {
+        color: #888888;
+        font-size: 10pt;
+        font-style: italic;
+        margin-top: 10px;
+    }
+}

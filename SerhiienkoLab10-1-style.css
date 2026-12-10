@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+    padding: 3px;
+}
+
+.block {
+    border: 1px solid #FFFFFF;
+    margin: 3px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Кольори блоків відповідно до зразка */
+.block1 { background-color: #5B9BD5; }
+.block2 { background-color: #5CD1D6; }
+.block3 { background-color: #E06666; }
+.block4 { background-color: #319B6B; }
+.block5 { background-color: #FFC000; }
+.block6 { background-color: #6E787D; }
+.block7 { background-color: #C55A11; }
+
+.top-section::after,
+.middle-row::after,
+.sub-left::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+@media (max-width: 499px) {
+    .block {
+        width: calc(100% - 6px);
+        min-height: 80px;
+    }
+}
+
+@media (min-width: 500px) {
+    .block1, .block6, .block7, .block4, .block5 {
+        width: calc(100% - 6px);
+        min-height: 100px;
+    }
+    .block2, .block3 {
+        float: left;
+        width: calc(50% - 6px);
+        min-height: 100px;
+    }
+}
+
+@media (min-width: 750px) {
+    .block1, .block7 {
+        width: calc(100% - 6px);
+        height: 14vh;
+    }
+    .block2, .block3 {
+        float: left;
+        width: calc(50% - 6px);
+        height: 14vh;
+    }
+    .block4 {
+        float: left;
+        width: calc(100% - 6px);
+        height: 16vh;
+    }
+    .sub-left {
+        float: left;
+        width: 55%;
+    }
+    .block5 {
+        float: left;
+        width: calc(45% - 6px);
+        height: calc(30vh + 6px);
+    }
+    .block6 {
+        width: calc(100% - 6px);
+        height: 20vh;
+    }
+}
+
+@media (min-width: 950px) {
+    .left-area {
+        float: left;
+        width: 78%;
+    }
+    .block1 {
+        width: calc(100% - 6px);
+        height: calc(28vh - 6px);
+    }
+    .sub-left {
+        float: left;
+        width: 58%;
+    }
+    .block2, .block3 {
+        float: left;
+        width: calc(50% - 6px);
+        height: calc(22vh - 6px);
+    }
+    .block4 {
+        float: left;
+        width: calc(100% - 6px);
+        height: calc(28vh - 6px);
+    }
+    .block5 {
+        float: left;
+        width: calc(42% - 6px);
+        height: calc(50vh - 6px);
+    }
+    .block6 {
+        float: left;
+        width: calc(22% - 6px);
+        height: calc(78vh - 6px);
+    }
+    .block7 {
+        clear: both;
+        width: calc(100% - 6px);
+        height: calc(22vh - 12px);
+    }
+}
+
+@media (min-width: 1200px) {
+    .left-area {
+        width: 80%;
+    }
+    .block6 {
+        width: calc(20% - 6px);
+    }
+}

@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #2B90E8;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-bottom: 3px solid #E06666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left h1 {
+    font-size: 20pt;
+    color: #000000;
+}
+
+.header-left p {
+    font-size: 11pt;
+    font-weight: bold;
+}
+
+.header-right a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    font-size: 12pt;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.form-box {
+    width: 400px;
+    border: 1px solid #CCCCCC;
+    background-color: #FFFFFF;
+}
+
+.form-title {
+    background-color: #2B90E8;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 14pt;
+}
+
+form {
+    padding: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 11pt;
+    color: #333333;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #CCCCCC;
+    border-radius: 3px;
+    font-family: Arial;
+    font-size: 11pt;
+}
+
+.btn-submit {
+    width: auto;
+    float: right;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #EFEFEF;
+    border: 1px solid #999999;
+    cursor: pointer;
+}
+
+form::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer {
+    background-color: #263238;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    font-size: 10pt;
+}

@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+    background-color: #F9F9F9;
+}
+
+h1 {
+    font-size: 18pt;
+    color: #333333;
+}
+
+.task-box {
+    background-color: #FFFFFF;
+    border: 1px solid #CCCCCC;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+button {
+    font-family: Arial;
+    font-size: 11pt;
+    padding: 8px 15px;
+    cursor: pointer;
+    background-color: #2B6CB0;
+    color: #FFFFFF;
+    border: none;
+}
+
+button:hover {
+    background-color: #1A4971;
+}
+
+#day-output {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #006600;
+}
